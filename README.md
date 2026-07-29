@@ -16,6 +16,17 @@ The user-level Desktop Sharing daemon was listening, but it had no stored RDP cr
 > [!IMPORTANT]
 > Keep an SSH session open while changing remote-desktop services. Disabling the service that owns your current RDP connection will disconnect you immediately.
 
+## Tested environment
+
+This guide was developed and validated with:
+
+- Ubuntu 26.04 LTS
+- GNOME Shell 50.1
+- `gnome-remote-desktop` 50.0-0ubuntu2
+- Wayland
+
+Other Ubuntu and GNOME releases may use different commands, ports, or settings labels.
+
 ## Symptoms
 
 - The RDP password does not appear to match the Ubuntu account password.
